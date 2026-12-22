@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Umar Abdullahi - Frontend Developer Portfolio">
+    <title>Umar Abdullahi | Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= NAVIGATION ================= -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">UMAR<span>.</span></a>
+
+            <div class="nav-right">
+                <div class="nav-links" id="navLinks">
+                    <a href="#home" class="active">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark or light mode">
+                    ☀️
+                </button>
+
+                <button class="menu-button" id="menuButton" aria-label="Open navigation menu">
+                    ☰
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <header id="home" class="hero">
+        <div class="hero-content reveal">
+            <p class="hero-small">HELLO, I'M</p>
+            <h1>UMAR ABDULLAHI</h1>
+            <h2>
+                <span id="typingText"></span><span class="cursor">|</span>
+            </h2>
+            <p class="hero-description">
+                Building fast, responsive, and accessible web experiences using
+                HTML, CSS, JavaScript, React, TypeScript, and Next.js.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View My Work</a>
+                <a href="Umar_Abdullahi_CV.pdf" download class="btn secondary-btn">Download CV</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/yourusername" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+                <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+                <a href="https://x.com/yourusername" target="_blank" rel="noopener" aria-label="X">X / Twitter</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="section">
+        <div class="container">
+            <p class="section-label reveal">WHO I AM</p>
+            <h2 class="section-title reveal">ABOUT ME</h2>
+
+            <div class="about-content reveal">
+                <div class="about-text">
+                    <p>
+                        I'm a frontend developer focused on building fast,
+                        responsive, and accessible web experiences that turn
+                        visitors into users.
+                    </p>
+                    <p>
+                        I specialize in modern JavaScript frameworks like
+                        React and Next.js, with a strong foundation in HTML5,
+                        CSS3, Tailwind CSS, and TypeScript.
+                    </p>
+                    <p>
+                        With a product-first mindset, I translate Figma
+                        designs into pixel-perfect, performant code. I care about
+                        Core Web Vitals, clean component architecture, and
+                        writing code that's easy to maintain and scale.
+                    </p>
+                    <p class="about-final">
+                        Let's build something that looks great and works even better.
+                    </p>
+                </div>
+
+                <!-- QUICK STATS -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>3+</h3>
+                        <p>Years Coding</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>15+</h3>
+                        <p>Projects Built</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>100%</h3>
+                        <p>Responsive Design</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="section alt-section">
+        <div class="container">
+            <p class="section-label reveal">WHAT I DO</p>
+            <h2 class="section-title reveal">MY SKILLS</h2>
+
+            <div class="skills-grid">
+                <div class="skill-card reveal">
+                    <div class="skill-icon">HTML</div>
+                    <h3>HTML5</h3>
+                    <p>Semantic markup, SEO best practices, and accessible website structure.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">CSS</div>
+                    <h3>CSS3 & Tailwind</h3>
+                    <p>Flexbox, Grid, responsive mobile-first layouts, and smooth animations.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">JS</div>
+                    <h3>JavaScript</h3>
+                    <p>ES6+, async API integration, DOM manipulation, and interactivity.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">R</div>
+                    <h3>React</h3>
+                    <p>Reusable component architecture, hooks, and modern state management.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">TS</div>
+                    <h3>TypeScript</h3>
+                    <p>Strongly typed, reliable, and easily maintainable codebases.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon">NX</div>
+                    <h3>Next.js</h3>
+                    <p>Server-side rendering, routing, and high-performance web apps.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= EXPERIENCE / TIMELINE ================= -->
+    <section id="experience" class="section">
+        <div class="container">
+            <p class="section-label reveal">MY JOURNEY</p>
+            <h2 class="section-title reveal">EXPERIENCE</h2>
+
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2025 – Present</span>
+                        <h3>Freelance Frontend Developer</h3>
+                        <p>
+                            Designing and building custom e-commerce stores, business
+                            landing pages, and admin dashboards for clients with a strong
+                            focus on speed, UX, and mobile responsiveness.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024 – 2025</span>
+                        <h3>Frontend Web Projects & Collaboration</h3>
+                        <p>
+                            Translated Figma UI designs into production React and Next.js
+                            code, collaborating with backend developers to integrate REST APIs.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2023 – 2024</span>
+                        <h3>Web Development Foundations</h3>
+                        <p>
+                            Mastered core web fundamentals including HTML5, CSS3, modern
+                            JavaScript, responsive design, and Git version control.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section alt-section">
+        <div class="container">
+            <p class="section-label reveal">MY WORK</p>
+            <h2 class="section-title reveal">PROJECTS</h2>
+
+            <!-- FILTER BUTTONS -->
+            <div class="filter-buttons reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="landing">Landing Pages</button>
+                <button class="filter-btn" data-filter="app">Web Apps</button>
+                <button class="filter-btn" data-filter="dashboard">Dashboards</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- PROJECT 1 -->
+                <article class="project-card reveal" data-category="landing">
+                    <div class="project-number">01</div>
+                    <div class="project-content">
+                        <h3>E-commerce Landing Page</h3>
+                        <p>Responsive landing page for a fashion store built with HTML, CSS, and JavaScript.</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="#" class="project-link open-modal"
+                           data-title="E-commerce Landing Page"
+                           data-desc="A fast, mobile-first fashion store landing page featuring smooth product filtering, a slide-out cart drawer, and optimized images for high Core Web Vitals."
+                           data-tags="HTML, CSS, JavaScript"
+                           data-demo="#"
+                           data-code="#">
+                            Preview Project →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PROJECT 2 -->
+                <article class="project-card reveal" data-category="app">
+                    <div class="project-number">02</div>
+                    <div class="project-content">
+                        <h3>Weather App</h3>
+                        <p>Weather application that fetches real-time data from an API and displays forecasts.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>API</span>
+                            <span>Tailwind</span>
+                        </div>
+                        <a href="#" class="project-link open-modal"
+                           data-title="Weather App"
+                           data-desc="Real-time forecast application consuming a public weather API with city search, unit switching, and responsive state cards."
+                           data-tags="React, API, Tailwind"
+                           data-demo="#"
+                           data-code="#">
+                            Preview Project →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PROJECT 3 -->
+                <article class="project-card reveal" data-category="dashboard">
+                    <div class="project-number">03</div>
+                    <div class="project-content">
+                        <h3>Business Dashboard</h3>
+                        <p>A clean and responsive dashboard interface designed for managing business analytics.</p>
+                        <div class="project-tags">
+                            <span>JavaScript</span>
+                            <span>CSS</span>
+                            <span>Dashboard</span>
+                        </div>
+                        <a href="#" class="project-link open-modal"
+                           data-title="Business Dashboard"
+                           data-desc="Responsive analytics interface organized around KPI cards, filterable tables, and mobile-friendly navigation."
+                           data-tags="JavaScript, CSS, Dashboard"
+                           data-demo="#"
+                           data-code="#">
+                            Preview Project →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PROJECT 4 -->
+                <article class="project-card reveal" data-category="app">
+                    <div class="project-number">04</div>
+                    <div class="project-content">
+                        <h3>Task Manager App</h3>
+                        <p>Interactive to-do and productivity tracker with filtering and local storage persistence.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>CSS</span>
+                        </div>
+                        <a href="#" class="project-link open-modal"
+                           data-title="Task Manager App"
+                           data-desc="Productivity tracker with status filters, keyboard shortcuts, and automatic localStorage persistence."
+                           data-tags="React, TypeScript, CSS"
+                           data-demo="#"
+                           data-code="#">
+                            Preview Project →
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <p class="section-label reveal">GET IN TOUCH</p>
+            <h2 class="section-title reveal">CONTACT ME</h2>
+            <p class="contact-intro reveal">
+                Let's work together! Send me a message and I'll get back to you as soon as possible.
+            </p>
+
+            <form id="contactForm" class="contact-form reveal">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Write your message..." required></textarea>
+                </div>
+
+                <button type="submit" class="submit-button" id="submitButton">Send Message</button>
+                <p id="formMessage" class="form-message"></p>
+            </form>
+
+            <div class="direct-contact reveal">
+                <h3>Or reach me directly</h3>
+                <p>Email: <a href="mailto:umarabdullahi22055@gmail.com">umarabdullahi22055@gmail.com</a></p>
+                <p>Phone: <a href="tel:+2349074138931">+234 907 413 8931</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROJECT MODAL ================= -->
+    <div id="projectModal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">×</button>
+            <h3 id="modalTitle">Project Title</h3>
+            <p id="modalDesc">Project description goes here.</p>
+            <div class="project-tags" id="modalTags"></div>
+            <div class="modal-actions">
+                <a id="modalDemo" href="#" target="_blank" rel="noopener" class="btn primary-btn">Live Demo</a>
+                <a id="modalCode" href="#" target="_blank" rel="noopener" class="btn secondary-btn">GitHub Code</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="container">
+            <p>© 2026 UMAR ABDULLAHI. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="backToTop" class="back-to-top" aria-label="Scroll back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
